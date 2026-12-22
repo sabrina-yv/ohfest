@@ -7,13 +7,12 @@ UI/UX case study untuk aplikasi pemesanan tiket konser dan festival musik dengan
 - **Context:** UI/UX Design Final Project — President University Pekanbaru (Sabrina Salsabila, 031202500060)
 
 ## Preview
-![OHFEST Preview](./assets/home.png)
+- Figma Design: https://www.figma.com/design/OopKsBNY9Ua4hqpt4ttO6B/OhFest-UI-UX
+- Figma Prototype: https://www.figma.com/proto/OopKsBNY9Ua4hqpt4ttO6B/OhFest-UI-UX?node-id=0-1&p=f&t=z2gS8B7foX6oy3zW-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A1250&show-proto-sidebar=1
+- Full Report: ./docs/Sabrina Salsabila_UI_UX_Final Report.docx
 
 ## Key Highlights
 - **User Flow & IA:** Menyusun alur Authentication, Home, Explore, My Tickets, dan Profile agar navigasi lebih konsisten.
 - **Usability Iteration:** Berdasarkan pengujian 3 partisipan, memperbaiki arah klik event card yang sempat mengarah ke halaman detail yang sama, merapikan layout detail acara, dan menyederhanakan kontrol pemilihan tiket.
 - **Design System:** Mengorganisir Wireframes, Component Library, dan UI Design (termasuk promo/voucher dan riwayat tiket).
 
-## Links
-- Figma: https://www.figma.com/design/OopKsBNY9Ua4hqpt4ttO6B/OhFest-UI-UX
-- Full Report: ./docs/Sabrina Salsabila_UI_UX_Final Report.docx
