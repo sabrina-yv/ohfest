@@ -1,0 +1,19 @@
+# OHFEST — Concert & Festival Ticketing App
+
+UI/UX case study untuk aplikasi pemesanan tiket konser dan festival musik dengan alur eksplorasi kategori (All Concert, Rock, Pop, Indie, Koplo), pemilihan tiket, pembayaran, dan akses QR ticket di My Tickets.
+
+- **Role:** UI/UX Designer & UX Researcher
+- **Tools:** Figma
+- **Context:** UI/UX Design Final Project — President University Pekanbaru (Sabrina Salsabila, 031202500060)
+
+## Preview
+![OHFEST Preview](./assets/home.png)
+
+## Key Highlights
+- **User Flow & IA:** Menyusun alur Authentication, Home, Explore, My Tickets, dan Profile agar navigasi lebih konsisten.
+- **Usability Iteration:** Berdasarkan pengujian 3 partisipan, memperbaiki arah klik event card yang sempat mengarah ke halaman detail yang sama, merapikan layout detail acara, dan menyederhanakan kontrol pemilihan tiket.
+- **Design System:** Mengorganisir Wireframes, Component Library, dan UI Design (termasuk promo/voucher dan riwayat tiket).
+
+## Links
+- Figma: https://www.figma.com/design/OopKsBNY9Ua4hqpt4ttO6B/OhFest-UI-UX
+- Full Report: ./docs/Sabrina Salsabila_UI_UX_Final Report.docx
