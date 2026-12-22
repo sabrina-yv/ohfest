@@ -7,7 +7,8 @@ UI/UX case study untuk aplikasi pemesanan tiket konser dan festival musik dengan
 - **Context:** UI/UX Design Final Project — President University Pekanbaru (Sabrina Salsabila, 031202500060)
 
 ## Preview
-![OHFEST Preview](./assets/home.png)
+<img width="393" height="852" alt="05 · Home" src="https://github.com/user-attachments/assets/bcf6b2a4-8908-4dfe-b28a-4bbf7cd55e85" />
+
 
 ## Key Highlights
 - **User Flow & IA:** Menyusun alur Authentication, Home, Explore, My Tickets, dan Profile agar navigasi lebih konsisten.
